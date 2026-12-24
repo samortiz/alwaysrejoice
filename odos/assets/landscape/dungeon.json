@@ -1,0 +1,1920 @@
+{
+ "atlas": "dungeon",
+ "image": "dungeon.png",
+ "projection": "2:1 isometric",
+ "pixels_per_world_unit": 54.468,
+ "assets": {
+  "prp_238": {
+   "name": "Rope Ladder Down",
+   "decor": false,
+   "deck": false,
+   "collision_radius": 0.85,
+   "fade_behind": false,
+   "doors": [
+    {
+     "x": 1.5,
+     "y": -0.0,
+     "in": [
+      -1.0,
+      -0.0
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 346,
+     "y": 1378,
+     "w": 116,
+     "h": 65,
+     "anchor": [
+      55,
+      31
+     ],
+     "shadow": {
+      "x": 1162,
+      "y": 1378,
+      "w": 134,
+      "h": 55,
+      "anchor": [
+       54,
+       27
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 270.0,
+     "x": 162,
+     "y": 1378,
+     "w": 115,
+     "h": 66,
+     "anchor": [
+      61,
+      32
+     ],
+     "shadow": {
+      "x": 1050,
+      "y": 1378,
+      "w": 111,
+      "h": 56,
+      "anchor": [
+       56,
+       28
+      ]
+     }
+    }
+   ]
+  },
+  "prp_239": {
+   "name": "Rope Ladder Up",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": true,
+   "collision_box": [
+    1.4,
+    1.5
+   ],
+   "doors": [
+    {
+     "x": 1.15,
+     "y": -0.0,
+     "in": [
+      -1.0,
+      -0.0
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 0,
+     "y": 229,
+     "w": 113,
+     "h": 186,
+     "anchor": [
+      53,
+      173
+     ],
+     "shadow": {
+      "x": 545,
+      "y": 1220,
+      "w": 201,
+      "h": 78,
+      "anchor": [
+       46,
+       64
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 270.0,
+     "x": 647,
+     "y": 0,
+     "w": 83,
+     "h": 204,
+     "anchor": [
+      33,
+      174
+     ],
+     "shadow": {
+      "x": 1141,
+      "y": 848,
+      "w": 198,
+      "h": 95,
+      "anchor": [
+       28,
+       66
+      ]
+     }
+    }
+   ]
+  },
+  "prp_240": {
+   "name": "Hatch Ladder",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": true,
+   "collision_box": [
+    1.5,
+    1.6
+   ],
+   "doors": [
+    {
+     "x": 1.2,
+     "y": -0.0,
+     "in": [
+      -1.0,
+      -0.0
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 308,
+     "y": 229,
+     "w": 117,
+     "h": 183,
+     "anchor": [
+      65,
+      159
+     ],
+     "shadow": {
+      "x": 1238,
+      "y": 948,
+      "w": 217,
+      "h": 92,
+      "anchor": [
+       57,
+       69
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 270.0,
+     "x": 426,
+     "y": 229,
+     "w": 117,
+     "h": 183,
+     "anchor": [
+      52,
+      159
+     ],
+     "shadow": {
+      "x": 1019,
+      "y": 948,
+      "w": 218,
+      "h": 92,
+      "anchor": [
+       45,
+       69
+      ]
+     }
+    }
+   ]
+  },
+  "prp_241": {
+   "name": "Mine Shaft",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": true,
+   "collision_box": [
+    2.1,
+    2.5
+   ],
+   "doors": [
+    {
+     "x": 1.5,
+     "y": -0.15,
+     "in": [
+      -1.0,
+      -0.0
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 1340,
+     "y": 416,
+     "w": 154,
+     "h": 145,
+     "anchor": [
+      77,
+      98
+     ],
+     "shadow": {
+      "x": 0,
+      "y": 1042,
+      "w": 198,
+      "h": 92,
+      "anchor": [
+       75,
+       46
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 270.0,
+     "x": 559,
+     "y": 584,
+     "w": 180,
+     "h": 136,
+     "anchor": [
+      96,
+      98
+     ],
+     "shadow": {
+      "x": 0,
+      "y": 1135,
+      "w": 204,
+      "h": 84,
+      "anchor": [
+       92,
+       46
+      ]
+     }
+    }
+   ]
+  },
+  "prp_242": {
+   "name": "Rock Stair Up",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": true,
+   "collision_box": [
+    2.3,
+    2.6
+   ],
+   "doors": [
+    {
+     "x": 1.45,
+     "y": -0.0,
+     "in": [
+      -1.0,
+      -0.0
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 0,
+     "y": 0,
+     "w": 197,
+     "h": 228,
+     "anchor": [
+      108,
+      175
+     ],
+     "shadow": {
+      "x": 1324,
+      "y": 584,
+      "w": 202,
+      "h": 122,
+      "anchor": [
+       92,
+       79
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 270.0,
+     "x": 198,
+     "y": 0,
+     "w": 198,
+     "h": 221,
+     "anchor": [
+      88,
+      173
+     ],
+     "shadow": {
+      "x": 0,
+      "y": 726,
+      "w": 277,
+      "h": 121,
+      "anchor": [
+       86,
+       78
+      ]
+     }
+    }
+   ]
+  },
+  "prp_243": {
+   "name": "Rock Stair Down",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": false,
+   "collision_box": [
+    2.1,
+    1.7
+   ],
+   "doors": [
+    {
+     "x": 1.45,
+     "y": -0.0,
+     "in": [
+      -1.0,
+      -0.0
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 428,
+     "y": 726,
+     "w": 149,
+     "h": 105,
+     "anchor": [
+      75,
+      66
+     ],
+     "shadow": {
+      "x": 328,
+      "y": 1135,
+      "w": 153,
+      "h": 81,
+      "anchor": [
+       74,
+       45
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 270.0,
+     "x": 0,
+     "y": 848,
+     "w": 149,
+     "h": 99,
+     "anchor": [
+      73,
+      59
+     ],
+     "shadow": {
+      "x": 918,
+      "y": 1220,
+      "w": 168,
+      "h": 78,
+      "anchor": [
+       72,
+       41
+      ]
+     }
+    }
+   ]
+  },
+  "prp_244": {
+   "name": "Sewer Grate",
+   "decor": true,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": false,
+   "doors": [
+    {
+     "x": 0.0,
+     "y": -0.0,
+     "in": [
+      -1.0,
+      -0.0
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 1419,
+     "y": 1378,
+     "w": 100,
+     "h": 52,
+     "anchor": [
+      50,
+      27
+     ],
+     "shadow": {
+      "x": 101,
+      "y": 1446,
+      "w": 98,
+      "h": 49,
+      "anchor": [
+       48,
+       25
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 90.0,
+     "x": 0,
+     "y": 1446,
+     "w": 100,
+     "h": 52,
+     "anchor": [
+      50,
+      27
+     ],
+     "shadow": {
+      "x": 200,
+      "y": 1446,
+      "w": 98,
+      "h": 49,
+      "anchor": [
+       48,
+       25
+      ]
+     }
+    }
+   ]
+  },
+  "prp_245": {
+   "name": "Sewer Ladder",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": true,
+   "collision_box": [
+    1.0,
+    1.7
+   ],
+   "doors": [
+    {
+     "x": 0.95,
+     "y": -0.0,
+     "in": [
+      -1.0,
+      -0.0
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 544,
+     "y": 229,
+     "w": 102,
+     "h": 182,
+     "anchor": [
+      56,
+      162
+     ],
+     "shadow": {
+      "x": 853,
+      "y": 1042,
+      "w": 212,
+      "h": 85,
+      "anchor": [
+       51,
+       66
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 270.0,
+     "x": 647,
+     "y": 229,
+     "w": 102,
+     "h": 182,
+     "anchor": [
+      46,
+      162
+     ],
+     "shadow": {
+      "x": 1066,
+      "y": 1042,
+      "w": 209,
+      "h": 85,
+      "anchor": [
+       38,
+       66
+      ]
+     }
+    }
+   ]
+  },
+  "prp_246": {
+   "name": "Dungeon Door",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": true,
+   "collision_box": [
+    2.0,
+    0.34
+   ],
+   "default_state": "shut",
+   "states": {
+    "shut": {
+     "blocks_movement": true
+    },
+    "open": {
+     "blocks_movement": false
+    }
+   },
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 761,
+     "y": 416,
+     "w": 143,
+     "h": 161,
+     "anchor": [
+      95,
+      138
+     ],
+     "state": "open",
+     "shadow": {
+      "x": 1033,
+      "y": 1135,
+      "w": 238,
+      "h": 79,
+      "anchor": [
+       93,
+       56
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 1049,
+     "y": 416,
+     "w": 96,
+     "h": 161,
+     "anchor": [
+      48,
+      138
+     ],
+     "state": "shut",
+     "shadow": {
+      "x": 0,
+      "y": 1220,
+      "w": 190,
+      "h": 79,
+      "anchor": [
+       45,
+       56
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 90.0,
+     "x": 114,
+     "y": 229,
+     "w": 96,
+     "h": 185,
+     "anchor": [
+      48,
+      138
+     ],
+     "state": "open",
+     "shadow": {
+      "x": 578,
+      "y": 726,
+      "w": 191,
+      "h": 104,
+      "anchor": [
+       46,
+       57
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 90.0,
+     "x": 664,
+     "y": 416,
+     "w": 96,
+     "h": 162,
+     "anchor": [
+      48,
+      138
+     ],
+     "state": "shut",
+     "shadow": {
+      "x": 482,
+      "y": 1135,
+      "w": 191,
+      "h": 80,
+      "anchor": [
+       46,
+       57
+      ]
+     }
+    }
+   ]
+  },
+  "prp_247": {
+   "name": "Iron Grate Door",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": true,
+   "collision_box": [
+    2.0,
+    0.34
+   ],
+   "default_state": "shut",
+   "states": {
+    "shut": {
+     "blocks_movement": true
+    },
+    "open": {
+     "blocks_movement": false
+    }
+   },
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 905,
+     "y": 416,
+     "w": 143,
+     "h": 161,
+     "anchor": [
+      95,
+      138
+     ],
+     "state": "open",
+     "shadow": {
+      "x": 1272,
+      "y": 1135,
+      "w": 236,
+      "h": 79,
+      "anchor": [
+       91,
+       56
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 1146,
+     "y": 416,
+     "w": 96,
+     "h": 161,
+     "anchor": [
+      48,
+      138
+     ],
+     "state": "shut",
+     "shadow": {
+      "x": 191,
+      "y": 1220,
+      "w": 190,
+      "h": 79,
+      "anchor": [
+       45,
+       56
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 90.0,
+     "x": 211,
+     "y": 229,
+     "w": 96,
+     "h": 184,
+     "anchor": [
+      48,
+      138
+     ],
+     "state": "open",
+     "shadow": {
+      "x": 770,
+      "y": 726,
+      "w": 190,
+      "h": 103,
+      "anchor": [
+       45,
+       57
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 90.0,
+     "x": 1243,
+     "y": 416,
+     "w": 96,
+     "h": 161,
+     "anchor": [
+      48,
+      138
+     ],
+     "state": "shut",
+     "shadow": {
+      "x": 674,
+      "y": 1135,
+      "w": 190,
+      "h": 80,
+      "anchor": [
+       45,
+       57
+      ]
+     }
+    }
+   ]
+  },
+  "prp_260": {
+   "name": "Pit Props",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": true,
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 1012,
+     "y": 229,
+     "w": 138,
+     "h": 179,
+     "anchor": [
+      65,
+      145
+     ],
+     "shadow": {
+      "x": 591,
+      "y": 848,
+      "w": 219,
+      "h": 96,
+      "anchor": [
+       62,
+       64
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 90.0,
+     "x": 1151,
+     "y": 229,
+     "w": 137,
+     "h": 177,
+     "anchor": [
+      71,
+      143
+     ],
+     "shadow": {
+      "x": 0,
+      "y": 948,
+      "w": 229,
+      "h": 93,
+      "anchor": [
+       69,
+       62
+      ]
+     }
+    },
+    {
+     "seed": 2,
+     "yaw": 0.0,
+     "x": 882,
+     "y": 229,
+     "w": 129,
+     "h": 180,
+     "anchor": [
+      65,
+      146
+     ],
+     "shadow": {
+      "x": 150,
+      "y": 848,
+      "w": 218,
+      "h": 97,
+      "anchor": [
+       60,
+       65
+      ]
+     }
+    },
+    {
+     "seed": 2,
+     "yaw": 90.0,
+     "x": 1427,
+     "y": 229,
+     "w": 135,
+     "h": 176,
+     "anchor": [
+      70,
+      144
+     ],
+     "shadow": {
+      "x": 230,
+      "y": 948,
+      "w": 226,
+      "h": 93,
+      "anchor": [
+       68,
+       63
+      ]
+     }
+    },
+    {
+     "seed": 3,
+     "yaw": 0.0,
+     "x": 1289,
+     "y": 229,
+     "w": 137,
+     "h": 176,
+     "anchor": [
+      69,
+      143
+     ],
+     "shadow": {
+      "x": 457,
+      "y": 948,
+      "w": 224,
+      "h": 93,
+      "anchor": [
+       68,
+       63
+      ]
+     }
+    },
+    {
+     "seed": 3,
+     "yaw": 90.0,
+     "x": 750,
+     "y": 229,
+     "w": 131,
+     "h": 180,
+     "anchor": [
+      66,
+      143
+     ],
+     "shadow": {
+      "x": 369,
+      "y": 848,
+      "w": 221,
+      "h": 96,
+      "anchor": [
+       65,
+       62
+      ]
+     }
+    }
+   ]
+  },
+  "prp_261": {
+   "name": "Spoil Heap",
+   "decor": false,
+   "deck": false,
+   "collision_radius": 1.2,
+   "fade_behind": false,
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 1123,
+     "y": 726,
+     "w": 174,
+     "h": 99,
+     "anchor": [
+      90,
+      50
+     ],
+     "shadow": {
+      "x": 520,
+      "y": 1042,
+      "w": 174,
+      "h": 88,
+      "anchor": [
+       88,
+       44
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 120.0,
+     "x": 961,
+     "y": 726,
+     "w": 161,
+     "h": 103,
+     "anchor": [
+      82,
+      56
+     ],
+     "shadow": {
+      "x": 980,
+      "y": 848,
+      "w": 160,
+      "h": 96,
+      "anchor": [
+       80,
+       51
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 240.0,
+     "x": 1340,
+     "y": 848,
+     "w": 184,
+     "h": 94,
+     "anchor": [
+      93,
+      50
+     ],
+     "shadow": {
+      "x": 1276,
+      "y": 1042,
+      "w": 182,
+      "h": 85,
+      "anchor": [
+       89,
+       43
+      ]
+     }
+    },
+    {
+     "seed": 2,
+     "yaw": 0.0,
+     "x": 811,
+     "y": 848,
+     "w": 168,
+     "h": 96,
+     "anchor": [
+      87,
+      54
+     ],
+     "shadow": {
+      "x": 865,
+      "y": 1135,
+      "w": 167,
+      "h": 80,
+      "anchor": [
+       86,
+       40
+      ]
+     }
+    },
+    {
+     "seed": 2,
+     "yaw": 120.0,
+     "x": 278,
+     "y": 726,
+     "w": 149,
+     "h": 106,
+     "anchor": [
+      75,
+      59
+     ],
+     "shadow": {
+      "x": 370,
+      "y": 1042,
+      "w": 149,
+      "h": 91,
+      "anchor": [
+       73,
+       48
+      ]
+     }
+    },
+    {
+     "seed": 2,
+     "yaw": 240.0,
+     "x": 682,
+     "y": 948,
+     "w": 174,
+     "h": 93,
+     "anchor": [
+      88,
+      53
+     ],
+     "shadow": {
+      "x": 747,
+      "y": 1220,
+      "w": 170,
+      "h": 78,
+      "anchor": [
+       83,
+       40
+      ]
+     }
+    },
+    {
+     "seed": 3,
+     "yaw": 0.0,
+     "x": 857,
+     "y": 948,
+     "w": 161,
+     "h": 93,
+     "anchor": [
+      80,
+      52
+     ],
+     "shadow": {
+      "x": 382,
+      "y": 1220,
+      "w": 162,
+      "h": 79,
+      "anchor": [
+       79,
+       41
+      ]
+     }
+    },
+    {
+     "seed": 3,
+     "yaw": 120.0,
+     "x": 1298,
+     "y": 726,
+     "w": 156,
+     "h": 99,
+     "anchor": [
+      82,
+      57
+     ],
+     "shadow": {
+      "x": 695,
+      "y": 1042,
+      "w": 157,
+      "h": 88,
+      "anchor": [
+       81,
+       48
+      ]
+     }
+    },
+    {
+     "seed": 3,
+     "yaw": 240.0,
+     "x": 199,
+     "y": 1042,
+     "w": 170,
+     "h": 92,
+     "anchor": [
+      87,
+      52
+     ],
+     "shadow": {
+      "x": 0,
+      "y": 1300,
+      "w": 168,
+      "h": 77,
+      "anchor": [
+       83,
+       40
+      ]
+     }
+    }
+   ]
+  },
+  "prp_262": {
+   "name": "Miner's Locker",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": false,
+   "furniture": "chest",
+   "collision_box": [
+    0.55,
+    0.97
+   ],
+   "default_state": "closed",
+   "states": {
+    "closed": {
+     "blocks_movement": true
+    },
+    "open": {
+     "blocks_movement": true
+    }
+   },
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 1297,
+     "y": 1378,
+     "w": 60,
+     "h": 53,
+     "anchor": [
+      30,
+      40
+     ],
+     "state": "closed",
+     "shadow": {
+      "x": 311,
+      "y": 1499,
+      "w": 74,
+      "h": 34,
+      "anchor": [
+       26,
+       21
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 545,
+     "y": 1300,
+     "w": 71,
+     "h": 75,
+     "anchor": [
+      41,
+      62
+     ],
+     "state": "open",
+     "shadow": {
+      "x": 1184,
+      "y": 1446,
+      "w": 71,
+      "h": 44,
+      "anchor": [
+       26,
+       31
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 270.0,
+     "x": 1358,
+     "y": 1378,
+     "w": 60,
+     "h": 53,
+     "anchor": [
+      30,
+      40
+     ],
+     "state": "closed",
+     "shadow": {
+      "x": 236,
+      "y": 1499,
+      "w": 74,
+      "h": 35,
+      "anchor": [
+       26,
+       21
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 270.0,
+     "x": 617,
+     "y": 1300,
+     "w": 71,
+     "h": 75,
+     "anchor": [
+      30,
+      62
+     ],
+     "state": "open",
+     "shadow": {
+      "x": 1084,
+      "y": 1446,
+      "w": 99,
+      "h": 45,
+      "anchor": [
+       26,
+       31
+      ]
+     }
+    }
+   ]
+  },
+  "prp_263": {
+   "name": "Cairn",
+   "decor": false,
+   "deck": false,
+   "collision_radius": 0.45,
+   "fade_behind": false,
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 1430,
+     "y": 1300,
+     "w": 71,
+     "h": 70,
+     "anchor": [
+      37,
+      54
+     ],
+     "shadow": {
+      "x": 1451,
+      "y": 1446,
+      "w": 84,
+      "h": 36,
+      "anchor": [
+       35,
+       20
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 120.0,
+     "x": 1502,
+     "y": 1300,
+     "w": 68,
+     "h": 70,
+     "anchor": [
+      34,
+      54
+     ],
+     "shadow": {
+      "x": 0,
+      "y": 1499,
+      "w": 81,
+      "h": 36,
+      "anchor": [
+       32,
+       19
+      ]
+     }
+    },
+    {
+     "seed": 2,
+     "yaw": 0.0,
+     "x": 463,
+     "y": 1378,
+     "w": 68,
+     "h": 65,
+     "anchor": [
+      35,
+      49
+     ],
+     "shadow": {
+      "x": 161,
+      "y": 1499,
+      "w": 74,
+      "h": 36,
+      "anchor": [
+       30,
+       20
+      ]
+     }
+    },
+    {
+     "seed": 2,
+     "yaw": 120.0,
+     "x": 278,
+     "y": 1378,
+     "w": 67,
+     "h": 66,
+     "anchor": [
+      35,
+      49
+     ],
+     "shadow": {
+      "x": 82,
+      "y": 1499,
+      "w": 78,
+      "h": 36,
+      "anchor": [
+       33,
+       19
+      ]
+     }
+    }
+   ]
+  },
+  "prp_271": {
+   "name": "Brick Block",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": false,
+   "furniture": "wall",
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 340,
+     "y": 416,
+     "w": 80,
+     "h": 166,
+     "anchor": [
+      40,
+      147
+     ],
+     "shadow": {
+      "x": 1087,
+      "y": 1220,
+      "w": 188,
+      "h": 77,
+      "anchor": [
+       39,
+       57
+      ]
+     }
+    },
+    {
+     "seed": 2,
+     "yaw": 0.0,
+     "x": 421,
+     "y": 416,
+     "w": 80,
+     "h": 166,
+     "anchor": [
+      40,
+      147
+     ],
+     "shadow": {
+      "x": 1276,
+      "y": 1220,
+      "w": 188,
+      "h": 77,
+      "anchor": [
+       39,
+       57
+      ]
+     }
+    }
+   ]
+  },
+  "prp_272": {
+   "name": "Brick Block Low",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": false,
+   "furniture": "wall",
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 532,
+     "y": 1378,
+     "w": 80,
+     "h": 60,
+     "anchor": [
+      40,
+      41
+     ],
+     "shadow": {
+      "x": 600,
+      "y": 1446,
+      "w": 96,
+      "h": 46,
+      "anchor": [
+       39,
+       26
+      ]
+     }
+    },
+    {
+     "seed": 2,
+     "yaw": 0.0,
+     "x": 613,
+     "y": 1378,
+     "w": 80,
+     "h": 60,
+     "anchor": [
+      40,
+      41
+     ],
+     "shadow": {
+      "x": 697,
+      "y": 1446,
+      "w": 96,
+      "h": 46,
+      "anchor": [
+       39,
+       26
+      ]
+     }
+    }
+   ]
+  },
+  "prp_273": {
+   "name": "Stone Block",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": false,
+   "furniture": "wall",
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 502,
+     "y": 416,
+     "w": 80,
+     "h": 166,
+     "anchor": [
+      40,
+      147
+     ],
+     "shadow": {
+      "x": 169,
+      "y": 1300,
+      "w": 187,
+      "h": 76,
+      "anchor": [
+       38,
+       57
+      ]
+     }
+    },
+    {
+     "seed": 2,
+     "yaw": 0.0,
+     "x": 583,
+     "y": 416,
+     "w": 80,
+     "h": 166,
+     "anchor": [
+      40,
+      147
+     ],
+     "shadow": {
+      "x": 357,
+      "y": 1300,
+      "w": 187,
+      "h": 76,
+      "anchor": [
+       38,
+       57
+      ]
+     }
+    }
+   ]
+  },
+  "prp_274": {
+   "name": "Stone Block Low",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": false,
+   "furniture": "wall",
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 0,
+     "y": 1378,
+     "w": 80,
+     "h": 67,
+     "anchor": [
+      40,
+      48
+     ],
+     "shadow": {
+      "x": 299,
+      "y": 1446,
+      "w": 101,
+      "h": 47,
+      "anchor": [
+       38,
+       28
+      ]
+     }
+    },
+    {
+     "seed": 2,
+     "yaw": 0.0,
+     "x": 81,
+     "y": 1378,
+     "w": 80,
+     "h": 67,
+     "anchor": [
+      40,
+      48
+     ],
+     "shadow": {
+      "x": 401,
+      "y": 1446,
+      "w": 101,
+      "h": 47,
+      "anchor": [
+       38,
+       28
+      ]
+     }
+    }
+   ]
+  },
+  "prp_275": {
+   "name": "Rock Block",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": false,
+   "furniture": "wall",
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 0,
+     "y": 416,
+     "w": 84,
+     "h": 167,
+     "anchor": [
+      42,
+      146
+     ],
+     "shadow": {
+      "x": 877,
+      "y": 1300,
+      "w": 184,
+      "h": 73,
+      "anchor": [
+       42,
+       52
+      ]
+     }
+    },
+    {
+     "seed": 2,
+     "yaw": 0.0,
+     "x": 85,
+     "y": 416,
+     "w": 84,
+     "h": 167,
+     "anchor": [
+      42,
+      146
+     ],
+     "shadow": {
+      "x": 1062,
+      "y": 1300,
+      "w": 184,
+      "h": 73,
+      "anchor": [
+       42,
+       52
+      ]
+     }
+    },
+    {
+     "seed": 3,
+     "yaw": 0.0,
+     "x": 170,
+     "y": 416,
+     "w": 84,
+     "h": 167,
+     "anchor": [
+      42,
+      146
+     ],
+     "shadow": {
+      "x": 1247,
+      "y": 1300,
+      "w": 182,
+      "h": 73,
+      "anchor": [
+       41,
+       52
+      ]
+     }
+    },
+    {
+     "seed": 4,
+     "yaw": 0.0,
+     "x": 255,
+     "y": 416,
+     "w": 84,
+     "h": 166,
+     "anchor": [
+      42,
+      145
+     ],
+     "shadow": {
+      "x": 689,
+      "y": 1300,
+      "w": 187,
+      "h": 73,
+      "anchor": [
+       42,
+       52
+      ]
+     }
+    }
+   ]
+  },
+  "prp_276": {
+   "name": "Rock Block Low",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": false,
+   "furniture": "wall",
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 783,
+     "y": 1378,
+     "w": 88,
+     "h": 57,
+     "anchor": [
+      44,
+      36
+     ],
+     "shadow": {
+      "x": 794,
+      "y": 1446,
+      "w": 96,
+      "h": 46,
+      "anchor": [
+       42,
+       25
+      ]
+     }
+    },
+    {
+     "seed": 2,
+     "yaw": 0.0,
+     "x": 694,
+     "y": 1378,
+     "w": 88,
+     "h": 58,
+     "anchor": [
+      44,
+      37
+     ],
+     "shadow": {
+      "x": 503,
+      "y": 1446,
+      "w": 96,
+      "h": 47,
+      "anchor": [
+       42,
+       26
+      ]
+     }
+    },
+    {
+     "seed": 3,
+     "yaw": 0.0,
+     "x": 872,
+     "y": 1378,
+     "w": 88,
+     "h": 57,
+     "anchor": [
+      44,
+      36
+     ],
+     "shadow": {
+      "x": 988,
+      "y": 1446,
+      "w": 95,
+      "h": 46,
+      "anchor": [
+       41,
+       25
+      ]
+     }
+    },
+    {
+     "seed": 4,
+     "yaw": 0.0,
+     "x": 961,
+     "y": 1378,
+     "w": 88,
+     "h": 57,
+     "anchor": [
+      44,
+      36
+     ],
+     "shadow": {
+      "x": 891,
+      "y": 1446,
+      "w": 96,
+      "h": 46,
+      "anchor": [
+       42,
+       25
+      ]
+     }
+    }
+   ]
+  },
+  "prp_277": {
+   "name": "Drain Hole",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": false,
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 267,
+     "y": 1135,
+     "w": 60,
+     "h": 84,
+     "anchor": [
+      27,
+      68
+     ],
+     "shadow": {
+      "x": 1256,
+      "y": 1446,
+      "w": 97,
+      "h": 41,
+      "anchor": [
+       25,
+       26
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 270.0,
+     "x": 205,
+     "y": 1135,
+     "w": 61,
+     "h": 84,
+     "anchor": [
+      33,
+      68
+     ],
+     "shadow": {
+      "x": 1354,
+      "y": 1446,
+      "w": 96,
+      "h": 40,
+      "anchor": [
+       30,
+       25
+      ]
+     }
+    }
+   ]
+  },
+  "str_042": {
+   "name": "Cave Cleft",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": true,
+   "structure": {
+    "footprint": [
+     6,
+     6
+    ],
+    "inset": 1.0,
+    "doors": [
+     {
+      "x": 1.296,
+      "y": -0.0,
+      "in": [
+       -1.0,
+       -0.0
+      ]
+     }
+    ],
+    "circles": [
+     [
+      0.1,
+      1.381,
+      0.936
+     ],
+     [
+      -0.1,
+      -1.381,
+      0.91
+     ],
+     [
+      -1.236,
+      -0.0,
+      1.236
+     ]
+    ]
+   },
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 397,
+     "y": 0,
+     "w": 249,
+     "h": 207,
+     "anchor": [
+      129,
+      135
+     ],
+     "shadow": {
+      "x": 0,
+      "y": 584,
+      "w": 274,
+      "h": 141,
+      "anchor": [
+       128,
+       83
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 270.0,
+     "x": 1235,
+     "y": 0,
+     "w": 253,
+     "h": 192,
+     "anchor": [
+      116,
+      130
+     ],
+     "shadow": {
+      "x": 740,
+      "y": 584,
+      "w": 294,
+      "h": 132,
+      "anchor": [
+       115,
+       72
+      ]
+     }
+    },
+    {
+     "seed": 2,
+     "yaw": 0.0,
+     "x": 731,
+     "y": 0,
+     "w": 243,
+     "h": 200,
+     "anchor": [
+      131,
+      134
+     ],
+     "shadow": {
+      "x": 275,
+      "y": 584,
+      "w": 283,
+      "h": 137,
+      "anchor": [
+       126,
+       73
+      ]
+     }
+    },
+    {
+     "seed": 2,
+     "yaw": 270.0,
+     "x": 975,
+     "y": 0,
+     "w": 259,
+     "h": 197,
+     "anchor": [
+      129,
+      132
+     ],
+     "shadow": {
+      "x": 1035,
+      "y": 584,
+      "w": 288,
+      "h": 131,
+      "anchor": [
+       128,
+       79
+      ]
+     }
+    }
+   ]
+  }
+ }
+}
