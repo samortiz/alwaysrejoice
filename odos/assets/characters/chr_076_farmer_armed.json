@@ -432,7 +432,8 @@
     "bow": "chr_076_farmer_armed__bow",
     "rod": "chr_076_farmer_armed__rod",
     "pickaxe": "chr_076_farmer_armed__pickaxe",
-    "hammer": "chr_076_farmer_armed__hammer"
+    "hammer": "chr_076_farmer_armed__hammer",
+    "halberd": "chr_076_farmer_armed__halberd"
   },
   "animations": {
     "idle_s": {

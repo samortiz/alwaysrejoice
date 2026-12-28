@@ -1,5 +1,6 @@
 {
  "atlases": [
+  "castle.json",
   "dungeon.json",
   "flora.json",
   "furnishings.json",
@@ -7,6 +8,13 @@
   "mountains.json",
   "plants.json",
   "rocks.json",
+  "sea_beasts.json",
+  "ship_balinger.json",
+  "ship_caravel.json",
+  "ship_carrack.json",
+  "ship_cog.json",
+  "ship_smack.json",
+  "ships.json",
   "shrubs.json",
   "town.json",
   "trees.json",

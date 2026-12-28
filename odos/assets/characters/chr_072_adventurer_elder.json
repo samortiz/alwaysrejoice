@@ -189,7 +189,9 @@
     "greaves": "chr_072_adventurer_elder__greaves",
     "cape": "chr_072_adventurer_elder__cape",
     "pickaxe": "chr_072_adventurer_elder__pickaxe",
-    "hammer": "chr_072_adventurer_elder__hammer"
+    "hammer": "chr_072_adventurer_elder__hammer",
+    "surcoat": "chr_072_adventurer_elder__surcoat",
+    "halberd": "chr_072_adventurer_elder__halberd"
   },
   "animations": {
     "idle_s": {

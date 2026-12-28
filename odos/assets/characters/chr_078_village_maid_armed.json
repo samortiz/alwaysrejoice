@@ -398,7 +398,8 @@
     "bow": "chr_078_village_maid_armed__bow",
     "rod": "chr_078_village_maid_armed__rod",
     "pickaxe": "chr_078_village_maid_armed__pickaxe",
-    "hammer": "chr_078_village_maid_armed__hammer"
+    "hammer": "chr_078_village_maid_armed__hammer",
+    "halberd": "chr_078_village_maid_armed__halberd"
   },
   "animations": {
     "idle_s": {

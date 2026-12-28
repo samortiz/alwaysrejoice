@@ -338,7 +338,8 @@
     "bow": "chr_077_lad_armed__bow",
     "rod": "chr_077_lad_armed__rod",
     "pickaxe": "chr_077_lad_armed__pickaxe",
-    "hammer": "chr_077_lad_armed__hammer"
+    "hammer": "chr_077_lad_armed__hammer",
+    "halberd": "chr_077_lad_armed__halberd"
   },
   "animations": {
     "idle_s": {

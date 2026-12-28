@@ -183,7 +183,9 @@
     "greaves": "chr_070_adventurer_woman__greaves",
     "cape": "chr_070_adventurer_woman__cape",
     "pickaxe": "chr_070_adventurer_woman__pickaxe",
-    "hammer": "chr_070_adventurer_woman__hammer"
+    "hammer": "chr_070_adventurer_woman__hammer",
+    "surcoat": "chr_070_adventurer_woman__surcoat",
+    "halberd": "chr_070_adventurer_woman__halberd"
   },
   "animations": {
     "idle_s": {

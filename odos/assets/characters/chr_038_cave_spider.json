@@ -119,6 +119,38 @@
         "#c8c0b2",
         "#dfdbd3"
       ]
+    },
+    "silver": {
+      "skin": [
+        "#585f68",
+        "#6f7884",
+        "#8a929c",
+        "#a8aeb6"
+      ],
+      "band": [
+        "#8b97a9",
+        "#a8b2bf",
+        "#c6ccd4",
+        "#e6e9ec"
+      ],
+      "bristle": [
+        "#768396",
+        "#929ead",
+        "#b0b8c2",
+        "#d0d4da"
+      ],
+      "marking": [
+        "#a9b8c9",
+        "#c9d2dc",
+        "#e8ecf0",
+        "#f3f5f7"
+      ],
+      "eye": [
+        "#1495ff",
+        "#47afff",
+        "#7ac8ff",
+        "#b2dfff"
+      ]
     }
   },
   "animations": {

@@ -180,7 +180,9 @@
     "chausses": "chr_071_adventurer_youth__chausses",
     "greaves": "chr_071_adventurer_youth__greaves",
     "pickaxe": "chr_071_adventurer_youth__pickaxe",
-    "hammer": "chr_071_adventurer_youth__hammer"
+    "hammer": "chr_071_adventurer_youth__hammer",
+    "surcoat": "chr_071_adventurer_youth__surcoat",
+    "halberd": "chr_071_adventurer_youth__halberd"
   },
   "animations": {
     "idle_s": {

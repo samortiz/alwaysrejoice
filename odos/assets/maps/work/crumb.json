@@ -1,0 +1,1 @@
+{"id":"crumb","size":160,"speeds":[],"ground":".25600","plants":{},"rocks":[],"waters":[],"fishing":[],"spawns":[{"group":0,"kind":"grey_seal","count":6,"at":[97,84],"spread":4},{"group":1,"kind":"seagull","count":6,"at":[82,66],"spread":6}],"paces":{"grey_seal":{"run":0.8,"clips":{}},"seagull":{"run":2.2,"clips":{}}}}

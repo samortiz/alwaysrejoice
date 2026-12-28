@@ -1,0 +1,1 @@
+{"id":"loaf","size":160,"speeds":[],"ground":".25600","plants":{},"rocks":[],"waters":[],"fishing":[],"spawns":[{"group":0,"kind":"wyvern","count":1,"at":[70,76],"spread":1},{"group":1,"kind":"seagull","count":5,"at":[100,86],"spread":5}],"paces":{"seagull":{"run":2.2,"clips":{}},"wyvern":{"run":6,"clips":{"attack":0.82,"sting":0.85,"swoop":1.33}}}}

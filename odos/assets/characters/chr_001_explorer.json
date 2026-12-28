@@ -189,7 +189,9 @@
     "greaves": "chr_001_explorer__greaves",
     "cape": "chr_001_explorer__cape",
     "pickaxe": "chr_001_explorer__pickaxe",
-    "hammer": "chr_001_explorer__hammer"
+    "hammer": "chr_001_explorer__hammer",
+    "surcoat": "chr_001_explorer__surcoat",
+    "halberd": "chr_001_explorer__halberd"
   },
   "animations": {
     "idle_s": {
