@@ -1,0 +1,649 @@
+{
+ "atlas": "town_hillcrest",
+ "image": "town_hillcrest.png",
+ "projection": "2:1 isometric",
+ "pixels_per_world_unit": 54.468,
+ "assets": {
+  "prp_351": {
+   "name": "Wool Bales",
+   "decor": false,
+   "deck": false,
+   "collision_radius": 0.85,
+   "fade_behind": false,
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 805,
+     "y": 3889,
+     "w": 88,
+     "h": 77,
+     "anchor": [
+      49,
+      54
+     ],
+     "shadow": {
+      "x": 1620,
+      "y": 3889,
+      "w": 103,
+      "h": 47,
+      "anchor": [
+       46,
+       24
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 90.0,
+     "x": 982,
+     "y": 3889,
+     "w": 85,
+     "h": 77,
+     "anchor": [
+      37,
+      54
+     ],
+     "shadow": {
+      "x": 1299,
+      "y": 3889,
+      "w": 108,
+      "h": 49,
+      "anchor": [
+       34,
+       26
+      ]
+     }
+    },
+    {
+     "seed": 2,
+     "yaw": 0.0,
+     "x": 630,
+     "y": 3889,
+     "w": 88,
+     "h": 87,
+     "anchor": [
+      49,
+      64
+     ],
+     "shadow": {
+      "x": 1177,
+      "y": 3889,
+      "w": 121,
+      "h": 52,
+      "anchor": [
+       46,
+       29
+      ]
+     }
+    },
+    {
+     "seed": 2,
+     "yaw": 90.0,
+     "x": 544,
+     "y": 3889,
+     "w": 85,
+     "h": 90,
+     "anchor": [
+      37,
+      67
+     ],
+     "shadow": {
+      "x": 1068,
+      "y": 3889,
+      "w": 108,
+      "h": 54,
+      "anchor": [
+       34,
+       31
+      ]
+     }
+    },
+    {
+     "seed": 3,
+     "yaw": 0.0,
+     "x": 894,
+     "y": 3889,
+     "w": 87,
+     "h": 77,
+     "anchor": [
+      48,
+      54
+     ],
+     "shadow": {
+      "x": 1517,
+      "y": 3889,
+      "w": 102,
+      "h": 48,
+      "anchor": [
+       45,
+       25
+      ]
+     }
+    },
+    {
+     "seed": 3,
+     "yaw": 90.0,
+     "x": 719,
+     "y": 3889,
+     "w": 85,
+     "h": 78,
+     "anchor": [
+      37,
+      54
+     ],
+     "shadow": {
+      "x": 1408,
+      "y": 3889,
+      "w": 108,
+      "h": 49,
+      "anchor": [
+       34,
+       26
+      ]
+     }
+    }
+   ]
+  },
+  "str_064": {
+   "name": "Downs Cottage",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": true,
+   "structure": {
+    "footprint": [
+     5,
+     6
+    ],
+    "doors": [
+     {
+      "x": 2.75,
+      "y": -0.9,
+      "in": [
+       -1.0,
+       0.0
+      ]
+     }
+    ],
+    "chimneys": [
+     [
+      0.0,
+      2.15,
+      6.25
+     ]
+    ]
+   },
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 453,
+     "y": 1869,
+     "w": 452,
+     "h": 433,
+     "anchor": [
+      226,
+      326
+     ],
+     "shadow": {
+      "x": 1093,
+      "y": 3638,
+      "w": 546,
+      "h": 249,
+      "anchor": [
+       195,
+       151
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 270.0,
+     "x": 978,
+     "y": 1378,
+     "w": 452,
+     "h": 463,
+     "anchor": [
+      226,
+      356
+     ],
+     "shadow": {
+      "x": 545,
+      "y": 3638,
+      "w": 547,
+      "h": 249,
+      "anchor": [
+       196,
+       151
+      ]
+     }
+    },
+    {
+     "seed": 2,
+     "yaw": 0.0,
+     "x": 906,
+     "y": 1869,
+     "w": 452,
+     "h": 430,
+     "anchor": [
+      226,
+      323
+     ],
+     "shadow": {
+      "x": 0,
+      "y": 3638,
+      "w": 544,
+      "h": 250,
+      "anchor": [
+       196,
+       152
+      ]
+     }
+    },
+    {
+     "seed": 2,
+     "yaw": 270.0,
+     "x": 0,
+     "y": 1869,
+     "w": 452,
+     "h": 459,
+     "anchor": [
+      226,
+      352
+     ],
+     "shadow": {
+      "x": 0,
+      "y": 3889,
+      "w": 543,
+      "h": 249,
+      "anchor": [
+       195,
+       151
+      ]
+     }
+    }
+   ]
+  },
+  "str_065": {
+   "name": "Wool House",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": true,
+   "structure": {
+    "footprint": [
+     6,
+     7
+    ],
+    "doors": [
+     {
+      "x": 3.05,
+      "y": 1.2,
+      "in": [
+       -1.0,
+       0.0
+      ]
+     }
+    ],
+    "chimneys": [
+     [
+      0.0,
+      -2.65,
+      9.039
+     ]
+    ]
+   },
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 1458,
+     "y": 0,
+     "w": 504,
+     "h": 619,
+     "anchor": [
+      252,
+      497
+     ],
+     "shadow": {
+      "x": 0,
+      "y": 2749,
+      "w": 735,
+      "h": 310,
+      "anchor": [
+       226,
+       197
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 270.0,
+     "x": 491,
+     "y": 770,
+     "w": 504,
+     "h": 588,
+     "anchor": [
+      252,
+      466
+     ],
+     "shadow": {
+      "x": 736,
+      "y": 2749,
+      "w": 735,
+      "h": 310,
+      "anchor": [
+       226,
+       197
+      ]
+     }
+    }
+   ]
+  },
+  "str_066": {
+   "name": "Downs Farmhouse",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": true,
+   "structure": {
+    "footprint": [
+     5,
+     7
+    ],
+    "doors": [
+     {
+      "x": 2.75,
+      "y": 0.9,
+      "in": [
+       -1.0,
+       0.0
+      ]
+     }
+    ],
+    "chimneys": [
+     [
+      0.0,
+      -2.25,
+      6.969
+     ]
+    ]
+   },
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 1487,
+     "y": 770,
+     "w": 472,
+     "h": 500,
+     "anchor": [
+      236,
+      391
+     ],
+     "shadow": {
+      "x": 605,
+      "y": 3356,
+      "w": 608,
+      "h": 258,
+      "anchor": [
+       199,
+       158
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 270.0,
+     "x": 505,
+     "y": 1378,
+     "w": 472,
+     "h": 481,
+     "anchor": [
+      236,
+      372
+     ],
+     "shadow": {
+      "x": 1214,
+      "y": 3356,
+      "w": 608,
+      "h": 253,
+      "anchor": [
+       199,
+       153
+      ]
+     }
+    }
+   ]
+  },
+  "str_067": {
+   "name": "Shepherd's House",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": true,
+   "structure": {
+    "footprint": [
+     5,
+     7
+    ],
+    "doors": [
+     {
+      "x": 2.55,
+      "y": -1.2,
+      "in": [
+       -1.0,
+       0.0
+      ]
+     }
+    ],
+    "chimneys": [
+     [
+      0.0,
+      2.55,
+      9.065
+     ]
+    ]
+   },
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 996,
+     "y": 770,
+     "w": 490,
+     "h": 577,
+     "anchor": [
+      245,
+      466
+     ],
+     "shadow": {
+      "x": 0,
+      "y": 3060,
+      "w": 682,
+      "h": 295,
+      "anchor": [
+       202,
+       193
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 270.0,
+     "x": 0,
+     "y": 770,
+     "w": 490,
+     "h": 607,
+     "anchor": [
+      245,
+      496
+     ],
+     "shadow": {
+      "x": 683,
+      "y": 3060,
+      "w": 682,
+      "h": 293,
+      "anchor": [
+       203,
+       192
+      ]
+     }
+    }
+   ]
+  },
+  "str_108": {
+   "name": "Golden Inn",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": true,
+   "structure": {
+    "footprint": [
+     8,
+     11
+    ],
+    "doors": [
+     {
+      "x": 3.75,
+      "y": -0.0,
+      "in": [
+       -1.0,
+       0.0
+      ]
+     }
+    ],
+    "chimneys": [
+     [
+      0.0,
+      -4.45,
+      10.474
+     ]
+    ]
+   },
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 0,
+     "y": 0,
+     "w": 728,
+     "h": 769,
+     "anchor": [
+      364,
+      599
+     ],
+     "shadow": {
+      "x": 0,
+      "y": 2329,
+      "w": 960,
+      "h": 419,
+      "anchor": [
+       323,
+       258
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 270.0,
+     "x": 729,
+     "y": 0,
+     "w": 728,
+     "h": 740,
+     "anchor": [
+      364,
+      570
+     ],
+     "shadow": {
+      "x": 961,
+      "y": 2329,
+      "w": 959,
+      "h": 419,
+      "anchor": [
+       322,
+       258
+      ]
+     }
+    }
+   ]
+  },
+  "str_109": {
+   "name": "Golden Bakery",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": true,
+   "structure": {
+    "footprint": [
+     6,
+     8
+    ],
+    "doors": [
+     {
+      "x": 2.95,
+      "y": 1.9,
+      "in": [
+       -1.0,
+       0.0
+      ]
+     }
+    ],
+    "chimneys": [
+     [
+      0.0,
+      2.75,
+      6.264
+     ]
+    ]
+   },
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 1431,
+     "y": 1378,
+     "w": 504,
+     "h": 459,
+     "anchor": [
+      252,
+      337
+     ],
+     "shadow": {
+      "x": 1366,
+      "y": 3060,
+      "w": 605,
+      "h": 281,
+      "anchor": [
+       226,
+       168
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 270.0,
+     "x": 0,
+     "y": 1378,
+     "w": 504,
+     "h": 490,
+     "anchor": [
+      252,
+      368
+     ],
+     "shadow": {
+      "x": 0,
+      "y": 3356,
+      "w": 604,
+      "h": 281,
+      "anchor": [
+       226,
+       168
+      ]
+     }
+    }
+   ]
+  }
+ }
+}

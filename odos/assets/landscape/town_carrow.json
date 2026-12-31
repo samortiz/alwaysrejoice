@@ -1,0 +1,717 @@
+{
+ "atlas": "town_carrow",
+ "image": "town_carrow.png",
+ "projection": "2:1 isometric",
+ "pixels_per_world_unit": 54.468,
+ "assets": {
+  "prp_362": {
+   "name": "Figurehead",
+   "decor": false,
+   "deck": false,
+   "collision_radius": 0.5,
+   "fade_behind": false,
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 130,
+     "y": 3048,
+     "w": 34,
+     "h": 97,
+     "anchor": [
+      18,
+      90
+     ],
+     "shadow": {
+      "x": 1258,
+      "y": 3048,
+      "w": 103,
+      "h": 28,
+      "anchor": [
+       15,
+       25
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 90.0,
+     "x": 1858,
+     "y": 2860,
+     "w": 34,
+     "h": 106,
+     "anchor": [
+      18,
+      96
+     ],
+     "shadow": {
+      "x": 1050,
+      "y": 3048,
+      "w": 103,
+      "h": 39,
+      "anchor": [
+       15,
+       32
+      ]
+     }
+    },
+    {
+     "seed": 2,
+     "yaw": 0.0,
+     "x": 165,
+     "y": 3048,
+     "w": 34,
+     "h": 97,
+     "anchor": [
+      18,
+      90
+     ],
+     "shadow": {
+      "x": 1362,
+      "y": 3048,
+      "w": 103,
+      "h": 28,
+      "anchor": [
+       15,
+       25
+      ]
+     }
+    },
+    {
+     "seed": 2,
+     "yaw": 90.0,
+     "x": 1893,
+     "y": 2860,
+     "w": 34,
+     "h": 106,
+     "anchor": [
+      18,
+      96
+     ],
+     "shadow": {
+      "x": 1154,
+      "y": 3048,
+      "w": 103,
+      "h": 39,
+      "anchor": [
+       15,
+       32
+      ]
+     }
+    }
+   ]
+  },
+  "prp_363": {
+   "name": "Wreck Timber",
+   "decor": false,
+   "deck": false,
+   "collision_radius": 1.05,
+   "fade_behind": false,
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 1351,
+     "y": 2860,
+     "w": 120,
+     "h": 133,
+     "anchor": [
+      64,
+      103
+     ],
+     "shadow": {
+      "x": 453,
+      "y": 3048,
+      "w": 125,
+      "h": 81,
+      "anchor": [
+       48,
+       52
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 90.0,
+     "x": 1732,
+     "y": 2860,
+     "w": 125,
+     "h": 106,
+     "anchor": [
+      64,
+      80
+     ],
+     "shadow": {
+      "x": 931,
+      "y": 3048,
+      "w": 118,
+      "h": 53,
+      "anchor": [
+       46,
+       28
+      ]
+     }
+    },
+    {
+     "seed": 2,
+     "yaw": 0.0,
+     "x": 1607,
+     "y": 2860,
+     "w": 124,
+     "h": 119,
+     "anchor": [
+      64,
+      90
+     ],
+     "shadow": {
+      "x": 579,
+      "y": 3048,
+      "w": 114,
+      "h": 77,
+      "anchor": [
+       48,
+       48
+      ]
+     }
+    },
+    {
+     "seed": 2,
+     "yaw": 90.0,
+     "x": 200,
+     "y": 3048,
+     "w": 126,
+     "h": 93,
+     "anchor": [
+      64,
+      67
+     ],
+     "shadow": {
+      "x": 808,
+      "y": 3048,
+      "w": 122,
+      "h": 56,
+      "anchor": [
+       48,
+       32
+      ]
+     }
+    },
+    {
+     "seed": 3,
+     "yaw": 0.0,
+     "x": 1472,
+     "y": 2860,
+     "w": 134,
+     "h": 132,
+     "anchor": [
+      64,
+      100
+     ],
+     "shadow": {
+      "x": 327,
+      "y": 3048,
+      "w": 125,
+      "h": 82,
+      "anchor": [
+       48,
+       51
+      ]
+     }
+    },
+    {
+     "seed": 3,
+     "yaw": 90.0,
+     "x": 0,
+     "y": 3048,
+     "w": 129,
+     "h": 102,
+     "anchor": [
+      66,
+      76
+     ],
+     "shadow": {
+      "x": 694,
+      "y": 3048,
+      "w": 113,
+      "h": 61,
+      "anchor": [
+       46,
+       37
+      ]
+     }
+    }
+   ]
+  },
+  "str_085": {
+   "name": "Hull House",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": true,
+   "structure": {
+    "footprint": [
+     5,
+     7
+    ],
+    "doors": [
+     {
+      "x": 2.75,
+      "y": 0.9,
+      "in": [
+       -1.0,
+       0.0
+      ]
+     }
+    ],
+    "chimneys": [
+     [
+      0.0,
+      -2.25,
+      5.708
+     ]
+    ]
+   },
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 1435,
+     "y": 646,
+     "w": 436,
+     "h": 441,
+     "anchor": [
+      218,
+      332
+     ],
+     "shadow": {
+      "x": 313,
+      "y": 2322,
+      "w": 556,
+      "h": 250,
+      "anchor": [
+       199,
+       150
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 270.0,
+     "x": 859,
+     "y": 1202,
+     "w": 436,
+     "h": 409,
+     "anchor": [
+      218,
+      300
+     ],
+     "shadow": {
+      "x": 870,
+      "y": 2322,
+      "w": 556,
+      "h": 250,
+      "anchor": [
+       199,
+       150
+      ]
+     }
+    }
+   ]
+  },
+  "str_086": {
+   "name": "Patchwork House",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": true,
+   "structure": {
+    "footprint": [
+     5,
+     6
+    ],
+    "doors": [
+     {
+      "x": 2.75,
+      "y": -0.9,
+      "in": [
+       -1.0,
+       0.0
+      ]
+     }
+    ],
+    "chimneys": [
+     [
+      0.0,
+      2.15,
+      6.031
+     ]
+    ]
+   },
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 0,
+     "y": 1202,
+     "w": 429,
+     "h": 420,
+     "anchor": [
+      215,
+      313
+     ],
+     "shadow": {
+      "x": 553,
+      "y": 2613,
+      "w": 531,
+      "h": 246,
+      "anchor": [
+       194,
+       148
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 270.0,
+     "x": 577,
+     "y": 646,
+     "w": 428,
+     "h": 452,
+     "anchor": [
+      214,
+      345
+     ],
+     "shadow": {
+      "x": 1085,
+      "y": 2613,
+      "w": 531,
+      "h": 246,
+      "anchor": [
+       195,
+       148
+      ]
+     }
+    }
+   ]
+  },
+  "str_087": {
+   "name": "Purser's House",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": true,
+   "structure": {
+    "footprint": [
+     5,
+     6
+    ],
+    "doors": [
+     {
+      "x": 2.75,
+      "y": 0.9,
+      "in": [
+       -1.0,
+       0.0
+      ]
+     }
+    ],
+    "chimneys": [
+     [
+      0.0,
+      -2.15,
+      5.832
+     ]
+    ]
+   },
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 1006,
+     "y": 646,
+     "w": 428,
+     "h": 443,
+     "anchor": [
+      214,
+      336
+     ],
+     "shadow": {
+      "x": 0,
+      "y": 2613,
+      "w": 552,
+      "h": 246,
+      "anchor": [
+       194,
+       148
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 270.0,
+     "x": 430,
+     "y": 1202,
+     "w": 428,
+     "h": 411,
+     "anchor": [
+      214,
+      304
+     ],
+     "shadow": {
+      "x": 1427,
+      "y": 2322,
+      "w": 554,
+      "h": 246,
+      "anchor": [
+       196,
+       148
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 315.0,
+     "x": 1296,
+     "y": 1202,
+     "w": 343,
+     "h": 365,
+     "anchor": [
+      178,
+      288
+     ],
+     "shadow": {
+      "x": 0,
+      "y": 2860,
+      "w": 560,
+      "h": 187,
+      "anchor": [
+       176,
+       111
+      ]
+     }
+    }
+   ]
+  },
+  "str_088": {
+   "name": "Wreckwood Shack",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": true,
+   "structure": {
+    "footprint": [
+     4,
+     5
+    ],
+    "doors": [
+     {
+      "x": 2.05,
+      "y": -0.6,
+      "in": [
+       -1.0,
+       0.0
+      ]
+     }
+    ]
+   },
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 1551,
+     "y": 1975,
+     "w": 312,
+     "h": 290,
+     "anchor": [
+      156,
+      214
+     ],
+     "shadow": {
+      "x": 561,
+      "y": 2860,
+      "w": 395,
+      "h": 180,
+      "anchor": [
+       133,
+       113
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 270.0,
+     "x": 0,
+     "y": 2322,
+     "w": 312,
+     "h": 290,
+     "anchor": [
+      156,
+      214
+     ],
+     "shadow": {
+      "x": 957,
+      "y": 2860,
+      "w": 393,
+      "h": 180,
+      "anchor": [
+       133,
+       113
+      ]
+     }
+    }
+   ]
+  },
+  "str_089": {
+   "name": "Captain's House",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": true,
+   "structure": {
+    "footprint": [
+     7,
+     8
+    ],
+    "doors": [
+     {
+      "x": 3.35,
+      "y": -0.0,
+      "in": [
+       -1.0,
+       0.0
+      ]
+     }
+    ],
+    "chimneys": [
+     [
+      0.0,
+      -3.15,
+      8.96
+     ]
+    ]
+   },
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 561,
+     "y": 0,
+     "w": 576,
+     "h": 641,
+     "anchor": [
+      288,
+      503
+     ],
+     "shadow": {
+      "x": 0,
+      "y": 1623,
+      "w": 782,
+      "h": 351,
+      "anchor": [
+       257,
+       223
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 270.0,
+     "x": 0,
+     "y": 646,
+     "w": 576,
+     "h": 555,
+     "anchor": [
+      288,
+      417
+     ],
+     "shadow": {
+      "x": 783,
+      "y": 1623,
+      "w": 782,
+      "h": 351,
+      "anchor": [
+       257,
+       223
+      ]
+     }
+    }
+   ]
+  },
+  "str_090": {
+   "name": "Black Store",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": true,
+   "structure": {
+    "footprint": [
+     7,
+     8
+    ],
+    "doors": [
+     {
+      "x": 3.05,
+      "y": 2.2,
+      "in": [
+       -1.0,
+       0.0
+      ]
+     }
+    ],
+    "chimneys": [
+     [
+      0.0,
+      -3.05,
+      9.261
+     ]
+    ]
+   },
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 0,
+     "y": 0,
+     "w": 560,
+     "h": 645,
+     "anchor": [
+      280,
+      515
+     ],
+     "shadow": {
+      "x": 775,
+      "y": 1975,
+      "w": 775,
+      "h": 336,
+      "anchor": [
+       242,
+       215
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 270.0,
+     "x": 1138,
+     "y": 0,
+     "w": 559,
+     "h": 617,
+     "anchor": [
+      279,
+      485
+     ],
+     "shadow": {
+      "x": 0,
+      "y": 1975,
+      "w": 774,
+      "h": 346,
+      "anchor": [
+       241,
+       214
+      ]
+     }
+    }
+   ]
+  }
+ }
+}

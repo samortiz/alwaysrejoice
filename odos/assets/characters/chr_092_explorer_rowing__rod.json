@@ -5,12 +5,12 @@
   "image": "chr_092_explorer_rowing__rod.png",
   "depth_image": "chr_092_explorer_rowing__rod_depth.png",
   "frame_size": [
-    160,
-    160
+    224,
+    224
   ],
   "anchor": [
-    80,
-    111
+    112,
+    143
   ],
   "projection": "2:1 isometric",
   "pixels_per_world_unit": 54.468,
@@ -98,6 +98,12 @@
       "#4b5159",
       "#737a82",
       "#a0a6aa"
+    ],
+    "livery": [
+      "#451018",
+      "#781c26",
+      "#ad2f33",
+      "#d65c4c"
     ],
     "rune": [
       "#1e5c6e",

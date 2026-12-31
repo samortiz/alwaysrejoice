@@ -1,0 +1,572 @@
+{
+ "atlas": "town_harrowby",
+ "image": "town_harrowby.png",
+ "projection": "2:1 isometric",
+ "pixels_per_world_unit": 54.468,
+ "assets": {
+  "prp_360": {
+   "name": "Flower Tub",
+   "decor": false,
+   "deck": false,
+   "collision_radius": 0.45,
+   "fade_behind": false,
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 1626,
+     "y": 2281,
+     "w": 40,
+     "h": 47,
+     "anchor": [
+      20,
+      38
+     ],
+     "shadow": {
+      "x": 244,
+      "y": 2535,
+      "w": 61,
+      "h": 25,
+      "anchor": [
+       17,
+       17
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 90.0,
+     "x": 1502,
+     "y": 2281,
+     "w": 40,
+     "h": 50,
+     "anchor": [
+      20,
+      41
+     ],
+     "shadow": {
+      "x": 121,
+      "y": 2535,
+      "w": 57,
+      "h": 26,
+      "anchor": [
+       17,
+       18
+      ]
+     }
+    },
+    {
+     "seed": 2,
+     "yaw": 0.0,
+     "x": 1543,
+     "y": 2281,
+     "w": 40,
+     "h": 49,
+     "anchor": [
+      20,
+      40
+     ],
+     "shadow": {
+      "x": 306,
+      "y": 2535,
+      "w": 63,
+      "h": 24,
+      "anchor": [
+       17,
+       16
+      ]
+     }
+    },
+    {
+     "seed": 2,
+     "yaw": 90.0,
+     "x": 1461,
+     "y": 2281,
+     "w": 40,
+     "h": 52,
+     "anchor": [
+      20,
+      43
+     ],
+     "shadow": {
+      "x": 0,
+      "y": 2535,
+      "w": 61,
+      "h": 27,
+      "anchor": [
+       17,
+       19
+      ]
+     }
+    },
+    {
+     "seed": 3,
+     "yaw": 0.0,
+     "x": 1584,
+     "y": 2281,
+     "w": 41,
+     "h": 48,
+     "anchor": [
+      20,
+      39
+     ],
+     "shadow": {
+      "x": 179,
+      "y": 2535,
+      "w": 64,
+      "h": 25,
+      "anchor": [
+       17,
+       17
+      ]
+     }
+    },
+    {
+     "seed": 3,
+     "yaw": 90.0,
+     "x": 1418,
+     "y": 2281,
+     "w": 42,
+     "h": 52,
+     "anchor": [
+      22,
+      43
+     ],
+     "shadow": {
+      "x": 62,
+      "y": 2535,
+      "w": 58,
+      "h": 27,
+      "anchor": [
+       17,
+       19
+      ]
+     }
+    }
+   ]
+  },
+  "prp_361": {
+   "name": "Milk Churns",
+   "decor": false,
+   "deck": false,
+   "collision_radius": 0.55,
+   "fade_behind": false,
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 1314,
+     "y": 2281,
+     "w": 51,
+     "h": 63,
+     "anchor": [
+      25,
+      51
+     ],
+     "shadow": {
+      "x": 1829,
+      "y": 2281,
+      "w": 83,
+      "h": 34,
+      "anchor": [
+       24,
+       23
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 90.0,
+     "x": 1210,
+     "y": 2281,
+     "w": 51,
+     "h": 65,
+     "anchor": [
+      25,
+      52
+     ],
+     "shadow": {
+      "x": 1667,
+      "y": 2281,
+      "w": 80,
+      "h": 36,
+      "anchor": [
+       22,
+       24
+      ]
+     }
+    },
+    {
+     "seed": 2,
+     "yaw": 0.0,
+     "x": 1366,
+     "y": 2281,
+     "w": 51,
+     "h": 63,
+     "anchor": [
+      25,
+      51
+     ],
+     "shadow": {
+      "x": 1913,
+      "y": 2281,
+      "w": 83,
+      "h": 34,
+      "anchor": [
+       24,
+       23
+      ]
+     }
+    },
+    {
+     "seed": 2,
+     "yaw": 90.0,
+     "x": 1262,
+     "y": 2281,
+     "w": 51,
+     "h": 65,
+     "anchor": [
+      25,
+      52
+     ],
+     "shadow": {
+      "x": 1748,
+      "y": 2281,
+      "w": 80,
+      "h": 36,
+      "anchor": [
+       22,
+       24
+      ]
+     }
+    }
+   ]
+  },
+  "str_081": {
+   "name": "Cream Longhouse",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": true,
+   "structure": {
+    "footprint": [
+     5,
+     7
+    ],
+    "doors": [
+     {
+      "x": 2.75,
+      "y": 0.9,
+      "in": [
+       -1.0,
+       0.0
+      ]
+     }
+    ],
+    "chimneys": [
+     [
+      0.0,
+      -2.25,
+      7.078
+     ]
+    ]
+   },
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 1162,
+     "y": 0,
+     "w": 488,
+     "h": 506,
+     "anchor": [
+      244,
+      397
+     ],
+     "shadow": {
+      "x": 0,
+      "y": 2021,
+      "w": 613,
+      "h": 259,
+      "anchor": [
+       200,
+       159
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 270.0,
+     "x": 984,
+     "y": 692,
+     "w": 488,
+     "h": 488,
+     "anchor": [
+      244,
+      379
+     ],
+     "shadow": {
+      "x": 614,
+      "y": 2021,
+      "w": 612,
+      "h": 256,
+      "anchor": [
+       199,
+       156
+      ]
+     }
+    }
+   ]
+  },
+  "str_082": {
+   "name": "Rose Dairy",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": true,
+   "structure": {
+    "footprint": [
+     6,
+     7
+    ],
+    "doors": [
+     {
+      "x": 2.85,
+      "y": -1.0,
+      "in": [
+       -1.0,
+       0.0
+      ]
+     }
+    ],
+    "chimneys": [
+     [
+      0.0,
+      -2.35,
+      6.89
+     ]
+    ]
+   },
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 0,
+     "y": 692,
+     "w": 494,
+     "h": 503,
+     "anchor": [
+      247,
+      390
+     ],
+     "shadow": {
+      "x": 1432,
+      "y": 1681,
+      "w": 615,
+      "h": 261,
+      "anchor": [
+       206,
+       158
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 270.0,
+     "x": 0,
+     "y": 1196,
+     "w": 495,
+     "h": 484,
+     "anchor": [
+      247,
+      371
+     ],
+     "shadow": {
+      "x": 815,
+      "y": 1681,
+      "w": 616,
+      "h": 261,
+      "anchor": [
+       207,
+       157
+      ]
+     }
+    }
+   ]
+  },
+  "str_083": {
+   "name": "Honey Cottage",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": true,
+   "structure": {
+    "footprint": [
+     5,
+     6
+    ],
+    "doors": [
+     {
+      "x": 2.75,
+      "y": 0.9,
+      "in": [
+       -1.0,
+       0.0
+      ]
+     }
+    ],
+    "chimneys": [
+     [
+      0.0,
+      -2.15,
+      7.078
+     ]
+    ]
+   },
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 495,
+     "y": 692,
+     "w": 488,
+     "h": 502,
+     "anchor": [
+      244,
+      395
+     ],
+     "shadow": {
+      "x": 1227,
+      "y": 2021,
+      "w": 604,
+      "h": 254,
+      "anchor": [
+       195,
+       157
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 270.0,
+     "x": 1473,
+     "y": 692,
+     "w": 488,
+     "h": 485,
+     "anchor": [
+      244,
+      378
+     ],
+     "shadow": {
+      "x": 0,
+      "y": 2281,
+      "w": 604,
+      "h": 253,
+      "anchor": [
+       195,
+       155
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 315.0,
+     "x": 496,
+     "y": 1196,
+     "w": 372,
+     "h": 427,
+     "anchor": [
+      186,
+      347
+     ],
+     "shadow": {
+      "x": 605,
+      "y": 2281,
+      "w": 604,
+      "h": 191,
+      "anchor": [
+       154,
+       112
+      ]
+     }
+    }
+   ]
+  },
+  "str_084": {
+   "name": "Thatched Store",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": true,
+   "structure": {
+    "footprint": [
+     7,
+     8
+    ],
+    "doors": [
+     {
+      "x": 3.05,
+      "y": 2.2,
+      "in": [
+       -1.0,
+       0.0
+      ]
+     }
+    ],
+    "chimneys": [
+     [
+      0.0,
+      -3.05,
+      10.234
+     ]
+    ]
+   },
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 0,
+     "y": 0,
+     "w": 580,
+     "h": 691,
+     "anchor": [
+      290,
+      561
+     ],
+     "shadow": {
+      "x": 0,
+      "y": 1681,
+      "w": 814,
+      "h": 339,
+      "anchor": [
+       241,
+       218
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 270.0,
+     "x": 581,
+     "y": 0,
+     "w": 580,
+     "h": 673,
+     "anchor": [
+      290,
+      541
+     ],
+     "shadow": {
+      "x": 869,
+      "y": 1196,
+      "w": 815,
+      "h": 346,
+      "anchor": [
+       242,
+       214
+      ]
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,560 @@
+{
+ "atlas": "town_lastlight",
+ "image": "town_lastlight.png",
+ "projection": "2:1 isometric",
+ "pixels_per_world_unit": 54.468,
+ "assets": {
+  "prp_368": {
+   "name": "Storm Lantern Cairn",
+   "decor": false,
+   "deck": false,
+   "collision_radius": 0.6,
+   "fade_behind": false,
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 594,
+     "y": 3084,
+     "w": 64,
+     "h": 93,
+     "anchor": [
+      32,
+      77
+     ],
+     "shadow": {
+      "x": 1211,
+      "y": 3084,
+      "w": 101,
+      "h": 41,
+      "anchor": [
+       30,
+       26
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 90.0,
+     "x": 659,
+     "y": 3084,
+     "w": 64,
+     "h": 93,
+     "anchor": [
+      32,
+      77
+     ],
+     "shadow": {
+      "x": 1313,
+      "y": 3084,
+      "w": 101,
+      "h": 41,
+      "anchor": [
+       30,
+       26
+      ]
+     }
+    },
+    {
+     "seed": 2,
+     "yaw": 0.0,
+     "x": 724,
+     "y": 3084,
+     "w": 64,
+     "h": 93,
+     "anchor": [
+      32,
+      77
+     ],
+     "shadow": {
+      "x": 1415,
+      "y": 3084,
+      "w": 101,
+      "h": 41,
+      "anchor": [
+       30,
+       26
+      ]
+     }
+    },
+    {
+     "seed": 2,
+     "yaw": 90.0,
+     "x": 789,
+     "y": 3084,
+     "w": 64,
+     "h": 93,
+     "anchor": [
+      32,
+      77
+     ],
+     "shadow": {
+      "x": 1517,
+      "y": 3084,
+      "w": 101,
+      "h": 41,
+      "anchor": [
+       30,
+       26
+      ]
+     }
+    }
+   ]
+  },
+  "prp_369": {
+   "name": "Whale Rib Arch",
+   "decor": false,
+   "deck": false,
+   "collision_radius": 0.4,
+   "fade_behind": false,
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 0,
+     "y": 3084,
+     "w": 115,
+     "h": 162,
+     "anchor": [
+      58,
+      133
+     ],
+     "shadow": {
+      "x": 1033,
+      "y": 3084,
+      "w": 177,
+      "h": 72,
+      "anchor": [
+       55,
+       44
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 90.0,
+     "x": 116,
+     "y": 3084,
+     "w": 114,
+     "h": 162,
+     "anchor": [
+      58,
+      133
+     ],
+     "shadow": {
+      "x": 854,
+      "y": 3084,
+      "w": 178,
+      "h": 72,
+      "anchor": [
+       56,
+       44
+      ]
+     }
+    }
+   ]
+  },
+  "str_098": {
+   "name": "Storm House",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": true,
+   "structure": {
+    "footprint": [
+     6,
+     7
+    ],
+    "doors": [
+     {
+      "x": 2.85,
+      "y": -1.0,
+      "in": [
+       -1.0,
+       0.0
+      ]
+     }
+    ],
+    "chimneys": [
+     [
+      0.0,
+      -2.35,
+      5.272
+     ]
+    ]
+   },
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 0,
+     "y": 1318,
+     "w": 444,
+     "h": 426,
+     "anchor": [
+      222,
+      313
+     ],
+     "shadow": {
+      "x": 563,
+      "y": 2823,
+      "w": 563,
+      "h": 259,
+      "anchor": [
+       207,
+       156
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 270.0,
+     "x": 918,
+     "y": 1745,
+     "w": 444,
+     "h": 380,
+     "anchor": [
+      222,
+      267
+     ],
+     "shadow": {
+      "x": 0,
+      "y": 2823,
+      "w": 562,
+      "h": 260,
+      "anchor": [
+       206,
+       156
+      ]
+     }
+    }
+   ]
+  },
+  "str_099": {
+   "name": "Storm Hut",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": true,
+   "structure": {
+    "footprint": [
+     4,
+     5
+    ],
+    "doors": [
+     {
+      "x": 2.25,
+      "y": 0.7,
+      "in": [
+       -1.0,
+       0.0
+      ]
+     }
+    ],
+    "chimneys": [
+     [
+      0.0,
+      1.55,
+      4.393
+     ]
+    ]
+   },
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 1342,
+     "y": 2509,
+     "w": 336,
+     "h": 300,
+     "anchor": [
+      168,
+      214
+     ],
+     "shadow": {
+      "x": 1127,
+      "y": 2823,
+      "w": 433,
+      "h": 198,
+      "anchor": [
+       153,
+       121
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 270.0,
+     "x": 758,
+     "y": 2161,
+     "w": 336,
+     "h": 342,
+     "anchor": [
+      168,
+      256
+     ],
+     "shadow": {
+      "x": 1561,
+      "y": 2823,
+      "w": 433,
+      "h": 198,
+      "anchor": [
+       153,
+       121
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 315.0,
+     "x": 1679,
+     "y": 2509,
+     "w": 264,
+     "h": 287,
+     "anchor": [
+      132,
+      220
+     ],
+     "shadow": {
+      "x": 231,
+      "y": 3084,
+      "w": 362,
+      "h": 158,
+      "anchor": [
+       120,
+       92
+      ]
+     }
+    }
+   ]
+  },
+  "str_100": {
+   "name": "Last Store",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": true,
+   "structure": {
+    "footprint": [
+     7,
+     8
+    ],
+    "doors": [
+     {
+      "x": 3.05,
+      "y": 2.2,
+      "in": [
+       -1.0,
+       0.0
+      ]
+     }
+    ],
+    "chimneys": [
+     [
+      0.0,
+      -3.05,
+      8.838
+     ]
+    ]
+   },
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 1410,
+     "y": 0,
+     "w": 558,
+     "h": 625,
+     "anchor": [
+      279,
+      495
+     ],
+     "shadow": {
+      "x": 1095,
+      "y": 2161,
+      "w": 758,
+      "h": 336,
+      "anchor": [
+       242,
+       215
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 270.0,
+     "x": 0,
+     "y": 721,
+     "w": 558,
+     "h": 596,
+     "anchor": [
+      279,
+      464
+     ],
+     "shadow": {
+      "x": 0,
+      "y": 2161,
+      "w": 757,
+      "h": 347,
+      "anchor": [
+       241,
+       215
+      ]
+     }
+    }
+   ]
+  },
+  "str_101": {
+   "name": "Last Forge",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": true,
+   "structure": {
+    "footprint": [
+     6,
+     8
+    ],
+    "doors": [
+     {
+      "x": 3.25,
+      "y": 1.2,
+      "in": [
+       -1.0,
+       0.0
+      ]
+     }
+    ],
+    "chimneys": [
+     [
+      0.0,
+      -3.05,
+      5.886
+     ]
+    ]
+   },
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 559,
+     "y": 721,
+     "w": 560,
+     "h": 490,
+     "anchor": [
+      280,
+      356
+     ],
+     "shadow": {
+      "x": 671,
+      "y": 2509,
+      "w": 670,
+      "h": 311,
+      "anchor": [
+       249,
+       187
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 270.0,
+     "x": 1120,
+     "y": 721,
+     "w": 560,
+     "h": 438,
+     "anchor": [
+      280,
+      304
+     ],
+     "shadow": {
+      "x": 0,
+      "y": 2509,
+      "w": 670,
+      "h": 313,
+      "anchor": [
+       249,
+       187
+      ]
+     }
+    }
+   ]
+  },
+  "str_102": {
+   "name": "End of the Chart",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": true,
+   "structure": {
+    "footprint": [
+     8,
+     11
+    ],
+    "doors": [
+     {
+      "x": 3.75,
+      "y": -0.0,
+      "in": [
+       -1.0,
+       0.0
+      ]
+     }
+    ],
+    "chimneys": [
+     [
+      0.0,
+      -4.45,
+      9.441
+     ]
+    ]
+   },
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 0,
+     "y": 0,
+     "w": 704,
+     "h": 720,
+     "anchor": [
+      352,
+      550
+     ],
+     "shadow": {
+      "x": 445,
+      "y": 1318,
+      "w": 917,
+      "h": 415,
+      "anchor": [
+       322,
+       254
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 270.0,
+     "x": 705,
+     "y": 0,
+     "w": 704,
+     "h": 691,
+     "anchor": [
+      352,
+      521
+     ],
+     "shadow": {
+      "x": 0,
+      "y": 1745,
+      "w": 917,
+      "h": 415,
+      "anchor": [
+       322,
+       254
+      ]
+     }
+    }
+   ]
+  }
+ }
+}

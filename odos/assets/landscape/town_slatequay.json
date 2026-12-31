@@ -1,0 +1,334 @@
+{
+ "atlas": "town_slatequay",
+ "image": "town_slatequay.png",
+ "projection": "2:1 isometric",
+ "pixels_per_world_unit": 54.468,
+ "assets": {
+  "str_091": {
+   "name": "Slate Store",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": true,
+   "structure": {
+    "footprint": [
+     6,
+     7
+    ],
+    "doors": [
+     {
+      "x": 2.85,
+      "y": -1.0,
+      "in": [
+       -1.0,
+       0.0
+      ]
+     }
+    ],
+    "chimneys": [
+     [
+      0.0,
+      -2.35,
+      6.295
+     ]
+    ]
+   },
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 551,
+     "y": 659,
+     "w": 466,
+     "h": 475,
+     "anchor": [
+      233,
+      362
+     ],
+     "shadow": {
+      "x": 593,
+      "y": 1832,
+      "w": 591,
+      "h": 261,
+      "anchor": [
+       206,
+       157
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 270.0,
+     "x": 1018,
+     "y": 659,
+     "w": 465,
+     "h": 444,
+     "anchor": [
+      232,
+      331
+     ],
+     "shadow": {
+      "x": 0,
+      "y": 1832,
+      "w": 592,
+      "h": 261,
+      "anchor": [
+       207,
+       157
+      ]
+     }
+    }
+   ]
+  },
+  "str_092": {
+   "name": "Slate Hut",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": true,
+   "structure": {
+    "footprint": [
+     4,
+     5
+    ],
+    "doors": [
+     {
+      "x": 2.25,
+      "y": 0.7,
+      "in": [
+       -1.0,
+       0.0
+      ]
+     }
+    ],
+    "chimneys": [
+     [
+      0.0,
+      1.55,
+      4.621
+     ]
+    ]
+   },
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 0,
+     "y": 1509,
+     "w": 350,
+     "h": 322,
+     "anchor": [
+      175,
+      236
+     ],
+     "shadow": {
+      "x": 1185,
+      "y": 1832,
+      "w": 432,
+      "h": 200,
+      "anchor": [
+       152,
+       123
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 270.0,
+     "x": 1653,
+     "y": 1143,
+     "w": 349,
+     "h": 353,
+     "anchor": [
+      174,
+      267
+     ],
+     "shadow": {
+      "x": 0,
+      "y": 2094,
+      "w": 433,
+      "h": 199,
+      "anchor": [
+       153,
+       122
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 315.0,
+     "x": 1673,
+     "y": 1509,
+     "w": 270,
+     "h": 298,
+     "anchor": [
+      135,
+      231
+     ],
+     "shadow": {
+      "x": 434,
+      "y": 2094,
+      "w": 416,
+      "h": 158,
+      "anchor": [
+       120,
+       92
+      ]
+     }
+    }
+   ]
+  },
+  "str_093": {
+   "name": "Slate Tavern",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": true,
+   "structure": {
+    "footprint": [
+     7,
+     10
+    ],
+    "doors": [
+     {
+      "x": 3.65,
+      "y": 0.6,
+      "in": [
+       -1.0,
+       0.0
+      ]
+     }
+    ],
+    "chimneys": [
+     [
+      0.0,
+      4.05,
+      8.478
+     ]
+    ]
+   },
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 673,
+     "y": 0,
+     "w": 672,
+     "h": 638,
+     "anchor": [
+      336,
+      477
+     ],
+     "shadow": {
+      "x": 826,
+      "y": 1143,
+      "w": 826,
+      "h": 363,
+      "anchor": [
+       303,
+       212
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 270.0,
+     "x": 0,
+     "y": 0,
+     "w": 672,
+     "h": 658,
+     "anchor": [
+      336,
+      497
+     ],
+     "shadow": {
+      "x": 0,
+      "y": 1143,
+      "w": 825,
+      "h": 365,
+      "anchor": [
+       302,
+       213
+      ]
+     }
+    }
+   ]
+  },
+  "str_094": {
+   "name": "Slate Smithy",
+   "decor": false,
+   "deck": false,
+   "collision_radius": null,
+   "fade_behind": true,
+   "structure": {
+    "footprint": [
+     6,
+     8
+    ],
+    "doors": [
+     {
+      "x": 3.25,
+      "y": 1.0,
+      "in": [
+       -1.0,
+       0.0
+      ]
+     }
+    ],
+    "chimneys": [
+     [
+      0.0,
+      -2.95,
+      6.459
+     ]
+    ]
+   },
+   "variants": [
+    {
+     "seed": 1,
+     "yaw": 0.0,
+     "x": 1346,
+     "y": 0,
+     "w": 550,
+     "h": 513,
+     "anchor": [
+      275,
+      381
+     ],
+     "shadow": {
+      "x": 1012,
+      "y": 1509,
+      "w": 660,
+      "h": 304,
+      "anchor": [
+       245,
+       181
+      ]
+     }
+    },
+    {
+     "seed": 1,
+     "yaw": 270.0,
+     "x": 0,
+     "y": 659,
+     "w": 550,
+     "h": 483,
+     "anchor": [
+      275,
+      351
+     ],
+     "shadow": {
+      "x": 351,
+      "y": 1509,
+      "w": 660,
+      "h": 306,
+      "anchor": [
+       245,
+       181
+      ]
+     }
+    }
+   ]
+  }
+ }
+}
